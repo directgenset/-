@@ -1,0 +1,5 @@
+GENSET AI DESK 4.0 TEST
+Source package revision: clean-filenames-2026-12-02
+Test data directory: %LOCALAPPDATA%\GensetAIDesk4_Test
+Legacy 3.2 data directory is separate and must not be overwritten: %LOCALAPPDATA%\GensetAIDesk
+This is not a production-certified release. Windows EXE and scheduled-task integration require real Windows validation.

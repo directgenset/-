@@ -1,0 +1,11 @@
+GENSET AI DESK 4.0 - WINDOWS BUILD GUIDE
+
+Local build: install Python 3.11/3.12, then run build_windows.bat.
+Expected executable: dist\GENSET_AI_DESK\GENSET_AI_DESK.exe
+
+GitHub Actions: upload the repository including .github/workflows/windows-build.yml.
+Open Actions, choose Build Windows installer, then Run workflow.
+The workflow compiles on a Windows runner and publishes GENSET_AI_DESK_Windows_Installer as an artifact.
+
+The installer script expects dist\GENSET_AI_DESK\* and names the output GENSET_AI_DESK_4_Setup.exe.
+This workflow has not yet been executed against this repository; successful compilation and installation must be verified before calling it a release.
